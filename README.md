@@ -8,7 +8,7 @@
 
 
 
-$${\color{#822b2b}check \space strawpage \space for \space basic \space info \space (wip)}$$
+$${\color{#FFA500}check \space strawpage \space for \space basic \space info \space (wip)}$$
 
 
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎          ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[<img width="110" height="50" alt="logo" src="https://github.com/user-attachments/assets/e1e32673-e4bf-42e5-92a6-18bf9498172a" />
