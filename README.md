@@ -16,3 +16,4 @@ $${\color{#FFA500}check \space strawpage \space for \space basic \space info \sp
 ](https://excalibur.atabook.org/)
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎[<img width="110" height="50" alt="mid-logo" src="https://github.com/user-attachments/assets/0b5c9e26-3991-4e0b-b17b-f131fd8134aa" />](https://sublaseryaoi.straw.page)
 
+$${\color{#FF0000}no DNI but i still block freely}}$$
