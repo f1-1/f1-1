@@ -16,3 +16,6 @@ $${\color{#FFA500}check \space strawpage \space for \space basic \space info \sp
 ](https://excalibur.atabook.org/)
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎[<img width="110" height="50" alt="mid-logo" src="https://github.com/user-attachments/assets/0b5c9e26-3991-4e0b-b17b-f131fd8134aa" />](https://sublaseryaoi.straw.page)
 
+
+<img width="216" height="224" alt="pony-town-sp3 semi offtab c+h plsplsplsp-boop-blinking-padded-4x" src="https://github.com/user-attachments/assets/c2b8255f-b2cc-4566-9a40-10d2a042ea26" />
+
