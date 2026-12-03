@@ -5,7 +5,7 @@
 <img width="500" height="400" alt="maya-mayano-top-gun" src="https://github.com/user-attachments/assets/301d529d-5176-4fdc-b4d9-3e769cb6b4c3" />
 
 
-$${\color{#FF69B4}7(w8)} {\color{#008000}3} {\color{#FF0000}8} \space {\color{#FFFFFF}SP/SO}$$
+
 
 
 
