@@ -2,7 +2,8 @@
 
 
 
-<img width="500" height="400" alt="maya-mayano-top-gun" src="https://github.com/user-attachments/assets/301d529d-5176-4fdc-b4d9-3e769cb6b4c3" />
+<img width="498" height="500" alt="WhatsApp Image 2026-12-06 at 5 51 24 PM" src="https://github.com/user-attachments/assets/a3bd0b27-ee5f-43dd-bd07-f07bd0b00dd4" />
+
 
 
 
